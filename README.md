@@ -1,70 +1,47 @@
-# Getting Started with Create React App
+# 🎨 QR Canvas Studio
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+![QR Canvas Studio](https://img.shields.io/badge/Hackathon-Project-blue)
+![React](https://img.shields.io/badge/React-18.2.0-61DAFB)
+![License](https://img.shields.io/badge/License-MIT-green)
 
-## Available Scripts
+> Design QR codes that get scanned, not skipped ✨
 
-In the project directory, you can run:
+A beautiful, feature-rich QR code generator with customization options. Perfect for business cards, marketing materials, and digital campaigns.
 
-### `npm start`
+## 🌟 Live Demo
+[![Vercel](https://img.shields.io/badge/Live_Demo-Vercel-black)](https://qr-canvas-studio.vercel.app)
+*Deploy your own version for free!*
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## 📸 Screenshots
+![App Screenshot](https://via.placeholder.com/800x400/667eea/ffffff?text=QR+Canvas+Studio)
+*Modern interface with real-time preview*
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## ✨ Features
+- 🎨 **Custom Colors** - Choose any foreground/background color
+- 🏢 **Logo Upload** - Add your brand logo to QR codes
+- 📐 **Size Control** - Adjust from 100px to 500px
+- 🛡️ **Error Correction** - 4 levels for better scanning
+- 📥 **Multiple Formats** - Download as PNG or SVG
+- 🔍 **Real-time Preview** - See changes instantly
+- 📱 **Responsive Design** - Works on all devices
+- 🚀 **Fast & Lightweight** - No signup required
 
-### `npm test`
+## 🚀 Quick Start
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+### Prerequisites
+- Node.js 14.0 or higher
+- npm or yarn
 
-### `npm run build`
+### Installation
+```bash
+# Clone the repository
+git clone https://github.com/vrinda07vrinda-blip/qr-code-generator.git
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+# Navigate to project
+cd qr-canvas-studio
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+# Install dependencies
+npm install
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+# Start development server
+npm start
